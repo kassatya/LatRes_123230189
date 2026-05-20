@@ -1,0 +1,40 @@
+﻿[ΓêÜ] Flutter (Channel stable, 3.41.7, on Microsoft Windows [Version 10.0.26200.8457], locale en-US) [644ms]
+    ΓÇó Flutter version 3.41.7 on channel stable at D:\src\flutter
+    ΓÇó Upstream repository https://github.com/flutter/flutter.git
+    ΓÇó Framework revision cc0734ac71 (5 weeks ago), 2026-04-15 21:21:08 -0700
+    ΓÇó Engine revision 59aa584fdf
+    ΓÇó Dart version 3.11.5
+    ΓÇó DevTools version 2.54.2
+    ΓÇó Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[ΓêÜ] Windows Version (11 Home Single Language 64-bit, 25H2, 2009) [1,412ms]
+
+[ΓêÜ] Android toolchain - develop for Android devices (Android SDK version 36.1.0) [3.0s]
+    ΓÇó Android SDK at C:\Users\ASUS\AppData\Local\Android\sdk
+    ΓÇó Emulator version 36.4.9.0 (build_id 14788078) (CL:N/A)
+    ΓÇó Platform android-36.1, build-tools 36.1.0
+    ΓÇó Java binary at: D:\AndroidStudio\jbr\bin\java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    ΓÇó Java version OpenJDK Runtime Environment (build 21.0.9+-14649483-b1163.86)
+    ΓÇó All Android licenses accepted.
+
+[ΓêÜ] Chrome - develop for the web [305ms]
+    ΓÇó Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[!] Visual Studio - develop Windows apps (Visual Studio Build Tools 2019 16.11.46) [303ms]
+    ΓÇó Visual Studio at C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools
+    ΓÇó Visual Studio Build Tools 2019 version 16.11.35931.194
+    ΓÇó Windows 10 SDK version 10.0.19041.0
+    X The current Visual Studio installation is incomplete.
+      Please use Visual Studio Installer to complete the installation or reinstall Visual Studio.
+
+[ΓêÜ] Connected device (3 available) [300ms]
+    ΓÇó Windows (desktop) ΓÇó windows ΓÇó windows-x64    ΓÇó Microsoft Windows [Version 10.0.26200.8457]
+    ΓÇó Chrome (web)      ΓÇó chrome  ΓÇó web-javascript ΓÇó Google Chrome 148.0.7778.169
+    ΓÇó Edge (web)        ΓÇó edge    ΓÇó web-javascript ΓÇó Microsoft Edge 147.0.3912.98
+
+[ΓêÜ] Network resources [515ms]
+    ΓÇó All expected network resources are available.
+
+! Doctor found issues in 1 category.
